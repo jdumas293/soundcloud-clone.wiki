@@ -1,6 +1,6 @@
 # Feature List
 
-## 1. Users w/login, account creation etc....
+## 1. Users
 * Log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
