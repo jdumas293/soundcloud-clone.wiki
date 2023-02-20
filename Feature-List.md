@@ -1,0 +1,37 @@
+# Feature List
+
+## 1. Users w/login, account creation etc....
+
+1. New account creation:
+* Log in, log out, and guest/demo login
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in (like purchasing, liking, or reviewing)
+* Logged in users are directed to a home page displaying products.
+* Logged out users are directed to a home page displaying products.
+
+
+2. Tracks
+* Create, View/Listen, Update, and Delete tracks
+* Users can create a new track.
+* Users can listen to tracks posted by other users.
+* Unregistered users cannot create, view, update, or delete tracks and must create an account to access this functionality.
+
+3. Comments
+* Create, View, Update, and Delete comments
+* Users can create, view, update, and delete comments left on other users tracks.
+* Unregistered users cannot create, view, update, or delete comments and must create an account to access this functionality.
+
+4. Likes
+* Create and Delete likes
+* Users can like and remove likes from other users posted tracks.
+* Liked tracks are added to the 'likes' in a users profile.
+
+5. Search / Filter (BONUS)
+* Users can search for tracks by name.
+
+6. Direct Message (BONUS)
+* Users can direct message other users.
+
+
+
