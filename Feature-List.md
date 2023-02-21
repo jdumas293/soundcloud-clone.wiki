@@ -27,13 +27,13 @@
 * Users can like and remove likes from other users posted tracks.
 * Liked tracks are added to the 'likes' in a users profile.
 
-## 5. Search Filter
-* Users can search for tracks by title.
-* Unregistered users do not have access to the search feature.
-
-## 6. Direct Message (BONUS)
+## 5. Direct Message
 * Users can direct message other users.
 * Unregistered users cannot direct message other users.
+
+## 6. Search Filter (BONUS)
+* Users can search for tracks by title.
+* Unregistered users do not have access to the search feature.
 
 ## 7. Playlists (BONUS)
 * Users can add and remove tracks from created playlists.
