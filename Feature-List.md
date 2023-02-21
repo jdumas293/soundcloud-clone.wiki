@@ -13,6 +13,8 @@
 * Create, View/Listen, Update, and Delete tracks
 * Users can create a new track.
 * Users can listen to tracks posted by other users.
+* Users can update tracks they posted.
+* Users can delete tracks they posted.
 * Unregistered users cannot create, view, update, or delete tracks and must create an account to access this functionality.
 
 ## 3. Comments
@@ -25,11 +27,13 @@
 * Users can like and remove likes from other users posted tracks.
 * Liked tracks are added to the 'likes' in a users profile.
 
-## 5. Search / Filter (BONUS)
-* Users can search for tracks by name.
+## 5. Search Filter (BONUS)
+* Users can search for tracks by title.
+* Unregistered users do not have access to the search feature.
 
 ## 6. Direct Message (BONUS)
 * Users can direct message other users.
+* Unregistered users cannot direct message other users;
 
 
 
