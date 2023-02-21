@@ -43,18 +43,27 @@
 
 ### Listen to Track
 - As a logged in user, I can listen to tracks posted by other users.
+- Tracks can be played via the track card or single track page.
+- Tracks can be listened to on any page via the player located in the footer.
+- This player will appear anytime a song is played.
 - As an unregistered user I cannot listen to tracks posted by other users.
 
 ### Create track
 - As a logged in user, I can upload a new track.
+- The upload button is located in the nav and can be accessed from any page.
+- If the user enters invalid data, validation errors will assist them in re-entering valid data.
 - As an unregistered user, I cannot upload a new track.
 
 ### Update Track
 - As a logged in user, I can update tracks that I have posted.
+- Users can edit track info with the edit button located on the single track page.
+- If the user enters invalid data in the edit form, validation errors will assist them in re-entering valid data.
 - As an unregistered user, I cannot update tracks.
 
 ### Delete Track
 - As a logged in user, I can delete a track that I have posted.
+- Users can find the delete track button on the single track page.
+- If the delete fails, a message will let the user know the deletion was unsuccessful.
 - As an unregistered user I cannot delete tracks.
 
 
@@ -62,16 +71,23 @@
 
 ### View Comments
 - As a logged in user, I can view comments left on other users tracks.
+- Users can find comments left by other users on the single track page.
 - As an unregistered user, I cannot view comments left on other users tracks.
 
 ### Create Comment
 - As a logged in user, I can create comments on other users tracks.
+- Users can create comments on tracks by visiting the single track page.
+- If a user enters too much in the comment body, validation errors will let them know.
 - As an unregistered user, I cannot create comments on other users tracks.
 
 ### Update Comment
 - As a logged in user, I can update a previously written comment.
+- Users can edit comments with the edit button located next to each comment they own.
+- If a user enters too much in the comment body, validation errors will let them know.
 - As an unregistered user, I cannot update any comments.
 
 ### Delete Comment
 - As a logged in user, I can delete a previously written comment.
+- Users can delete comments with the delete button located next to each comment they own.
+- If the delete fails, a message will let the user know the deletion was unsuccessful.
 - As an unregistered user, I cannot update any comments.
